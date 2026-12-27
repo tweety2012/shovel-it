@@ -7,6 +7,8 @@ const LINES = {
       'Do I look like I own a shovel? Use your hands!',
       'I am watching you.',
       'You missed a bit.',
+      'My grandmother is quicker, and she is a painting.',
+      'Is that shovelling or dancing?',
     ],
     [
       'It is piling up! Move it!',
