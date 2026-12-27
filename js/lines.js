@@ -33,6 +33,8 @@ const LINES = {
       'IT IS IN MY KITCHEN!',
       'AAAAAAAAAAARGH!',
       'USELESS! USELESS! USELESS!',
+      'I HAVE SEEN GLACIERS MOVE FASTER!',
+      'THE SNOW IS LAUGHING AT YOU!',
     ],
   ],
 
