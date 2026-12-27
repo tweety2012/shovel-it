@@ -1,0 +1,9 @@
+{
+  "name": "shovel-it",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An old lady screams at you until you shovel her snow. There is no shovel.",
+  "scripts": {
+    "test": "node --test"
+  }
+}

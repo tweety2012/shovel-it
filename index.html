@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shovel it!</title>
+  <meta name="description" content="An old lady screams at you until you shovel her snow. There is no shovel.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Nunito:wght@700;900&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stage" aria-label="A snowy yard. An angry old lady leans out of her window, shouting at you."></canvas>
+
+  <div class="hud">
+    <div class="gauge">
+      <span id="gauge-label">Her blood pressure</span>
+      <div class="track"><div id="gauge-fill"></div></div>
+    </div>
+    <button id="sound" type="button">Click to hear her</button>
+  </div>
+
+  <p id="hint"></p>
+  <p id="captions" class="sr-only" aria-live="polite"></p>
+
+  <div id="ending" hidden>
+    <h1>You got slapped.</h1>
+    <p id="stats"></p>
+    <button id="again" type="button">Shovel again</button>
+  </div>
+
+  <!-- Order matters: each file uses things defined in the files above it. -->
+  <script src="js/config.js"></script>
+  <script src="js/lines.js"></script>
+  <script src="js/snow.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
