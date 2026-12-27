@@ -3,7 +3,7 @@ const LINES = {
   // Index 0 is merely cross. Index 4 is a medical emergency.
   shouting: [
     [
-      'You! Shovel my snow!',
+      'Oi! Tweety! Get shovelling!',
       'Do I look like I own a shovel? Use your hands!',
       'I am watching you.',
       'You missed a bit.',
