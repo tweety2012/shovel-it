@@ -39,7 +39,7 @@ const LINES = {
   ],
 
   handover: ['Good.', "Here's the shovel."],
-  slap: 'WHERE IS MY SNOW?!',
+  slap: 'WHERE DID ALL MY SNOW GO?!',
 };
 
 if (typeof module !== 'undefined') module.exports = { LINES };
