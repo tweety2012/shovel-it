@@ -2,7 +2,7 @@
 
 An old lady screams at you until you shovel her snow. There is no shovel.
 
-**Play it:** https://YOUR-USERNAME.github.io/shovel-it/
+**Play it:** https://tweety2012.github.io/shovel-it/
 
 ## How to play
 
